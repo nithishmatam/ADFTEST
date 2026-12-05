@@ -1,0 +1,16 @@
+{
+	"name": "rgcherondevproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "88bcb9f5-7cc0-4e04-b705-d7acc16c1340",
+		"tenantId": "401e60e2-471d-43ce-8f3c-06f02411d506"
+	}
+}
